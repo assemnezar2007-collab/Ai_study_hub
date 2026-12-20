@@ -1,0 +1,64 @@
+:root {
+  /* Brand Palette — Academic Navy & Calm Blue */
+  --navy-950: #091736;
+  --navy-900: #0f2557;
+  --navy-800: #173473;
+  --navy-700: #1e429f;
+  --blue-600: #2563eb;
+  --blue-500: #3b82f6;
+  --blue-100: #dbeafe;
+  --blue-50: #eff6ff;
+
+  /* Surfaces & Neutrals */
+  --bg-page: #f4f7fc;
+  --bg-card: #ffffff;
+  --bg-subtle: #f8fafd;
+  --bg-muted: #edf2f9;
+  --border-light: #e2e8f2;
+  --border-strong: #cbd5e6;
+
+  /* Ink / Text */
+  --ink-900: #0f172a;
+  --ink-700: #334155;
+  --ink-600: #475569;
+  --ink-500: #64748b;
+  --ink-400: #94a3b8;
+
+  /* Semantic Colors */
+  --green-700: #15803d;
+  --green-600: #16a34a;
+  --green-100: #dcfce7;
+  --green-50: #f0fdf4;
+  --green-border: #bbf7d0;
+
+  --red-700: #b91c1c;
+  --red-600: #dc2626;
+  --red-50: #fef2f2;
+  --red-border: #fecaca;
+
+  --amber-800: #92400e;
+  --amber-600: #d97706;
+  --amber-50: #fffbeb;
+  --amber-border: #fde68a;
+
+  /* Radii & Shadows */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 22px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(15, 37, 87, 0.04);
+  --shadow-sm: 0 4px 14px rgba(15, 37, 87, 0.05);
+  --shadow-md: 0 10px 28px rgba(15, 37, 87, 0.08);
+  --shadow-lg: 0 18px 40px rgba(15, 37, 87, 0.12);
+
+  /* Typography */
+  --font-ar: "Cairo", "Segoe UI", Tahoma, Arial, sans-serif;
+  --font-en: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  /* Layout */
+  --max-width: 1180px;
+  --nav-height: 70px;
+  --transition: 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
